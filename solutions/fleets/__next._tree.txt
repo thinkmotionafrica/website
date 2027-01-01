@@ -1,0 +1,10 @@
+:HL["/website/_next/static/media/290b3759a5fa0b24-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/website/_next/static/media/dc3053ec750959e6-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/website/_next/static/css/2b17258dad64b5f5.css","style"]
+:HL["/website/brand/logo.svg","image"]
+:HL["/website/pictures/fleet.webp?v=200aceaf","image",{"imageSrcSet":"/website/pictures/fleet-small.webp?v=9d280389 672w, /website/pictures/fleet.webp?v=200aceaf 1344w","imageSizes":"(max-width: 1023px) 100vw, 50vw"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"fleets","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"solutions","h":262208,"c":"$Q3"}]]
+1:[["children",{"s":"(site)","h":262176,"c":"$Q2"}]]
+0:{"b":"mqLllAQSZwF2ZtGiPoNdG","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
