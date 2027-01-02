@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin
 Disallow: /api
 
-Sitemap: https://thinkmotionafrica.github.io/website/sitemap.xml
+Sitemap: https://www.thinkmotion.africa/sitemap.xml

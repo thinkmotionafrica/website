@@ -1,10 +1,10 @@
-:HL["/website/_next/static/media/290b3759a5fa0b24-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/website/_next/static/media/dc3053ec750959e6-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/website/_next/static/css/2b17258dad64b5f5.css","style"]
-:HL["/website/brand/logo.svg","image"]
-:HL["/website/pictures/family.webp?v=9c913dbd","image",{"imageSrcSet":"/website/pictures/family-small.webp?v=0245ca3a 672w, /website/pictures/family.webp?v=9c913dbd 1344w","imageSizes":"(max-width: 1023px) 100vw, 50vw"}]
+:HL["/_next/static/media/290b3759a5fa0b24-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/dc3053ec750959e6-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/fd36d1b3f17adb99.css","style"]
+:HL["/brand/logo.svg","image"]
+:HL["/pictures/family.webp?v=9c913dbd","image",{"imageSrcSet":"/pictures/family-small.webp?v=0245ca3a 672w, /pictures/family.webp?v=9c913dbd 1344w","imageSizes":"(max-width: 1023px) 100vw, 50vw"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"owners","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"solutions","h":262208,"c":"$Q3"}]]
 1:[["children",{"s":"(site)","h":262176,"c":"$Q2"}]]
-0:{"b":"mqLllAQSZwF2ZtGiPoNdG","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"Nng0SxzPFJ86M43KUV8fN","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
